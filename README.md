@@ -29,7 +29,7 @@ GeoFlex Mobility Insights provides strategic insights for global workforce mobil
 An immersive product case study prototype for pre trip compliance scoring.
 
 ### * Remote: [RemoRoll](https://remoroll.lovable.app)
-A prototype for the Remote finance-trust bet. It shows a controller-grade reconciliation layer, not a BI hub, and wraps it in an immersive scrollytelling walkthrough plus a docs section that explains the thinking. A clickable showcase of a payroll financial trust layer: reconciliation and GL tie-out, explainable variance, lineage and audit, a reconciled API, and the metrics that judge it. 
+A prototype for the Remote finance-trust bet. It shows a controller-grade reconciliation layer, as a showcase of a payroll financial trust layer: reconciliation and GL tie-out, explainable variance, lineage and audit, a reconciled API, and the metrics that judge it. 
 
 
 ## E-Commerce/Retail
