@@ -52,5 +52,5 @@ Tiered Configuration Governance, managing customer care platform configurations.
 A prototype for Spread Group's brand universe (Spreadshirt marketplace B2C, Spreadshop creator B2B2C, TeamShirts B2B, SPOD API B2B) for a PDP portfolio strategy. 
 
 ##
-`The user has no direct affiliation with any of the above mentioned organisations or their associated entities, prototypes are built explicitly for demonstrative purposes using publicly available data sources. None of the findings and prototypes maybe used for commercial purposes without explicit written permission.`
+`Disclaimer: The user has no direct affiliation with any of the above mentioned organisations or their associated entities, prototypes are built explicitly for demonstrative purposes using publicly available data sources. None of the findings and prototypes maybe used for commercial purposes without explicit written permission.`
 
