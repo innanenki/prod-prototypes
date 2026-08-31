@@ -6,6 +6,9 @@ Work Product Prototypes built to address different challenges faced by different
 ### * Lovable: [LovGov](https://lovgov.lovable.app)
 Governance Gateway streamlines enterprise app deployment by automating IT approval workflows.
 
+## EdTech
+### * grow.file: [Forge Trust Path](https://forge-trust-path.lovable.app)
+Bringing auditability into vocational rehabilitation, expanding on inference quality. Includes a Competence Profile, Audit Trail, Profile Wallet and Decision Procurement.
 
 ## ESG
 ### * ecoplanet: [EcoTrustLadder](https://ecotrustladder.lovable.app)
@@ -20,6 +23,8 @@ Financial Lens converts solar yield data into investment-grade financial metrics
 ### * Carbmee: [CarbAuditMe](https://carbauditme.lovable.app)
 A confidence metadata layer for Carbmee's supplier module: quality scores, validation depth, and BOM coverage that travel with every CSRD and CBAM filing.
 
+### * Thermondo: [Insights Loop](https://thermo-insights.lovable.app)
+Incorporating Fault Diagnosis into the subscription model. Prototype includes scrollytelling walkthrough, a Service Cockpit handling live faults, a margin and churn simulator, along with documentation.
 
 ## Global Mobility
 ### * WorkFlex
@@ -30,7 +35,6 @@ An immersive product case study prototype for pre trip compliance scoring.
 
 ### * Remote: [RemoRoll](https://remoroll.lovable.app)
 A prototype for the Remote finance-trust bet. It shows a controller-grade reconciliation layer, as a showcase of a payroll financial trust layer: reconciliation and GL tie-out, explainable variance, lineage and audit, a reconciled API, and the metrics that judge it. 
-
 
 ## E-Commerce/Retail
 ### * nucao
