@@ -6,6 +6,9 @@ Work Product Prototypes built to address different challenges faced by different
 ### * Lovable: [LovGov](https://lovgov.lovable.app)
 Governance Gateway streamlines enterprise app deployment by automating IT approval workflows.
 
+### * ProdPeople: [Arrival](https://innanenki.github.io/cryo-arrival/index.html))
+Think Fry's scenario in Futurama - Arrival is a task first companion for a revived person's first week, with an AI guide that hands every hard moment to a named person, so support can scale from 8 agents to hundreds of revivals a day.
+
 ## EdTech
 ### * grow.file: [Forge Trust Path](https://forge-trust-path.lovable.app)
 Bringing auditability into vocational rehabilitation, expanding on inference quality. Includes a Competence Profile, Audit Trail, Profile Wallet and Decision Procurement.
